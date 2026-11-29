@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0092-reverse-linked-list-ii/) | Medium |
+| [0206-reverse-linked-list](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0206-reverse-linked-list/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -30,6 +31,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0050-powx-n/) | Medium |
+| [0206-reverse-linked-list](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0231-power-of-two/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |

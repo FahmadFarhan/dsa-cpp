@@ -25,8 +25,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0231-power-of-two/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0231-power-of-two/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->

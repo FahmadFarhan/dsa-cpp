@@ -1,7 +1,8 @@
 class Solution {
-    double check(double x) {
-        if(x<1.0) return false;
-        if(x==1.0) return true;
+    bool check(int x) {
+        if(x<1) return false;
+        if(x==1) return true;
+        if(x%2!=0) return false;
         return check(x/2.0);
     }
 public:
@@ -10,7 +11,6 @@ public:
         if(n==0) return false;
         if(n<0) return false;
         if(n>1 && n%2!=0) return false;
-        double x = (double)n;
-        return check(x);
+        return check(n);
     }
 };

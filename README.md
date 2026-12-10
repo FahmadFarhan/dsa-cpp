@@ -10,6 +10,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0704-binary-search](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0704-binary-search/) | Easy |
+| [1046-last-stone-weight](https://github.com/FahmadFarhan/dsa-cpp/tree/main/1046-last-stone-weight/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,4 +67,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1046-last-stone-weight](https://github.com/FahmadFarhan/dsa-cpp/tree/main/1046-last-stone-weight/) | Easy |
 <!---LeetCode Topics End-->

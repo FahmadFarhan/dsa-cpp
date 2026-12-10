@@ -21,6 +21,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0032-longest-valid-parentheses](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0344-reverse-string](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0344-reverse-string/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -53,4 +54,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0032-longest-valid-parentheses](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0032-longest-valid-parentheses](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0032-longest-valid-parentheses](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0032-longest-valid-parentheses/) | Hard |
 <!---LeetCode Topics End-->

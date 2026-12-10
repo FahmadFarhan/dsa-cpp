@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0092-reverse-linked-list-ii](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0206-reverse-linked-list/) | Easy |
+| [0328-odd-even-linked-list](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |

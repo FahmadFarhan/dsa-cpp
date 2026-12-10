@@ -10,6 +10,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0001-two-sum/) | Easy |
 | [0704-binary-search](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0704-binary-search/) | Easy |
 | [1046-last-stone-weight](https://github.com/FahmadFarhan/dsa-cpp/tree/main/1046-last-stone-weight/) | Easy |
 ## Binary Search
@@ -88,6 +89,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0001-two-sum/) | Easy |
 | [0133-clone-graph](https://github.com/FahmadFarhan/dsa-cpp/tree/main/0133-clone-graph/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
